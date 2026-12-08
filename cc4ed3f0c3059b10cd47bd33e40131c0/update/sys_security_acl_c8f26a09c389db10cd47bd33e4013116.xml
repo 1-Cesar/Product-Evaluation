@@ -7,24 +7,24 @@
         <condition/>
         <controlled_by_refs/>
         <decision_type>allow</decision_type>
-        <description>Allow delete for records in x_2335448_produc_0_product, never (all ACL conditions are empty).</description>
+        <description>Allow write for reward in x_2335448_produc_0_evaluation, for users with role x_2335448_produc_0.customer_care.</description>
         <local_or_existing>Existing</local_or_existing>
-        <name>x_2335448_produc_0_product</name>
-        <operation display_value="delete">delete</operation>
+        <name>x_2335448_produc_0_evaluation.reward</name>
+        <operation display_value="write">write</operation>
         <script/>
         <security_attribute/>
         <sys_class_name>sys_security_acl</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-07 02:46:02</sys_created_on>
-        <sys_id>1b41af38c3059b10cd47bd33e4013141</sys_id>
-        <sys_mod_count>3</sys_mod_count>
-        <sys_name>x_2335448_produc_0_product</sys_name>
+        <sys_created_on>2026-12-07 16:52:03</sys_created_on>
+        <sys_id>c8f26a09c389db10cd47bd33e4013116</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2335448_produc_0_evaluation.reward</sys_name>
         <sys_package display_value="Product Evaluation" source="x_2335448_produc_0">cc4ed3f0c3059b10cd47bd33e40131c0</sys_package>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">cc4ed3f0c3059b10cd47bd33e40131c0</sys_scope>
-        <sys_update_name>sys_security_acl_1b41af38c3059b10cd47bd33e4013141</sys_update_name>
+        <sys_update_name>sys_security_acl_c8f26a09c389db10cd47bd33e4013116</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-07 07:28:04</sys_updated_on>
+        <sys_updated_on>2026-12-07 16:52:03</sys_updated_on>
         <type display_value="record">record</type>
     </sys_security_acl>
 </record_update>

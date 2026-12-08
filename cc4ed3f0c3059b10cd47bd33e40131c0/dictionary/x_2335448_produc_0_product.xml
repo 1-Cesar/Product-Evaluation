@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9141eb38c3059b10cd47bd33e4013155" label="Product" max_length="40" name="x_2335448_produc_0_product" type="collection">
+        <element choice="1" label="Category" max_length="40" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Beauty" sequence="0" value="beauty"/>
+                <element inactive_on_update="false" label="Health" sequence="2" value="health"/>
+                <element inactive_on_update="false" label="Home" sequence="3" value="home"/>
+                <element inactive_on_update="false" label="Electronics" sequence="1" value="electronics"/>
+            </choice>
+        </element>
+        <element label="Technical specifications" max_length="1000" name="technical_specifications" type="string"/>
+        <element label="Name" max_length="100" name="name" type="string"/>
+        <element default="0" label="Total of evaluations" max_length="40" name="total_of_evaluations" type="integer"/>
+        <element label="Brand" max_length="40" name="brand" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Code" max_length="40" name="number" type="string"/>
+    </element>
+</database>

@@ -1,140 +1,114 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_choice action="INSERT_OR_UPDATE" field="rate" table="x_2335448_produc_0_evaluation" version="3">
+    <sys_choice action="INSERT_OR_UPDATE" field="state" table="x_2335448_produc_0_evaluation" version="3">
         <sys_choice_set action="INSERT_OR_UPDATE">
-            <element>rate</element>
+            <element>state</element>
             <name>x_2335448_produc_0_evaluation</name>
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-07 03:58:12</sys_created_on>
-            <sys_id>90d1f3b4c3859b10cd47bd33e4013104</sys_id>
+            <sys_created_on>2026-12-07 03:30:20</sys_created_on>
             <sys_mod_count>0</sys_mod_count>
-            <sys_name>rate</sys_name>
+            <sys_name>state</sys_name>
             <sys_package display_value="Product Evaluation" source="x_2335448_produc_0">cc4ed3f0c3059b10cd47bd33e40131c0</sys_package>
             <sys_policy/>
             <sys_scope display_value="Product Evaluation">cc4ed3f0c3059b10cd47bd33e40131c0</sys_scope>
-            <sys_update_name>sys_choice_x_2335448_produc_0_evaluation_rate</sys_update_name>
+            <sys_update_name>sys_choice_x_2335448_produc_0_evaluation_state</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 03:58:12</sys_updated_on>
+            <sys_updated_on>2026-12-07 03:30:20</sys_updated_on>
         </sys_choice_set>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>rate</element>
+            <element>state</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Great</label>
+            <label>New</label>
             <language>en</language>
             <name>x_2335448_produc_0_evaluation</name>
             <sequence>100</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-07 03:58:12</sys_created_on>
+            <sys_created_on>2026-12-07 03:30:20</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>98d1f3b4c3859b10cd47bd33e4013103</sys_id>
-            <sys_mod_count>1</sys_mod_count>
+            <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 03:59:31</sys_updated_on>
-            <value>great</value>
+            <sys_updated_on>2026-12-07 03:52:17</sys_updated_on>
+            <value>1</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>rate</element>
+            <element>state</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Very good</label>
+            <label>In analysis</label>
             <language>en</language>
             <name>x_2335448_produc_0_evaluation</name>
             <sequence>200</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-07 03:58:12</sys_created_on>
+            <sys_created_on>2026-12-07 03:30:20</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>14d1f3b4c3859b10cd47bd33e4013120</sys_id>
-            <sys_mod_count>1</sys_mod_count>
+            <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 03:59:36</sys_updated_on>
-            <value>very_good</value>
+            <sys_updated_on>2026-12-07 03:52:23</sys_updated_on>
+            <value>2</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>rate</element>
+            <element>state</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Good</label>
+            <label>Send reward</label>
             <language>en</language>
             <name>x_2335448_produc_0_evaluation</name>
             <sequence>300</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-07 03:58:12</sys_created_on>
+            <sys_created_on>2026-12-07 03:30:20</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>60d1f3b4c3859b10cd47bd33e401312f</sys_id>
-            <sys_mod_count>1</sys_mod_count>
+            <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 03:59:45</sys_updated_on>
-            <value>good</value>
+            <sys_updated_on>2026-12-07 03:52:30</sys_updated_on>
+            <value>-5</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>rate</element>
+            <element>state</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Neither</label>
+            <label>Reproved</label>
             <language>en</language>
             <name>x_2335448_produc_0_evaluation</name>
             <sequence>400</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-07 03:58:12</sys_created_on>
+            <sys_created_on>2026-12-07 03:30:21</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>acd1f3b4c3859b10cd47bd33e401313d</sys_id>
-            <sys_mod_count>1</sys_mod_count>
+            <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 03:59:51</sys_updated_on>
-            <value>neither</value>
+            <sys_updated_on>2026-12-07 03:52:43</sys_updated_on>
+            <value>7</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>rate</element>
+            <element>state</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Bad</label>
+            <label>Completed</label>
             <language>en</language>
             <name>x_2335448_produc_0_evaluation</name>
             <sequence>500</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-07 03:58:12</sys_created_on>
+            <sys_created_on>2026-12-07 03:30:20</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>e8d1f3b4c3859b10cd47bd33e401314c</sys_id>
-            <sys_mod_count>1</sys_mod_count>
+            <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 03:59:56</sys_updated_on>
-            <value>bad</value>
-        </sys_choice>
-        <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value/>
-            <element>rate</element>
-            <hint/>
-            <inactive>false</inactive>
-            <label>Very bad</label>
-            <language>en</language>
-            <name>x_2335448_produc_0_evaluation</name>
-            <sequence>600</sequence>
-            <synonyms/>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-07 03:58:12</sys_created_on>
-            <sys_domain>global</sys_domain>
-            <sys_domain_path>/</sys_domain_path>
-            <sys_id>28d1f3b4c3859b10cd47bd33e401315b</sys_id>
-            <sys_mod_count>1</sys_mod_count>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 04:00:02</sys_updated_on>
-            <value>very_bad</value>
+            <sys_updated_on>2026-12-07 03:52:49</sys_updated_on>
+            <value>3</value>
         </sys_choice>
     </sys_choice>
 </record_update>
