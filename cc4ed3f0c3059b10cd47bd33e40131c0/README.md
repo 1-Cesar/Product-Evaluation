@@ -26,3 +26,4 @@ If you find yourself unable to import your repository due to the presence of fil
    Currently listed dependencies:
    * Task table schema
    * System (apps/system_user)
+   * System Import Sets

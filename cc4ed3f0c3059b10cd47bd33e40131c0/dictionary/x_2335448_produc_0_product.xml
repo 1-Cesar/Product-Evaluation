@@ -9,9 +9,12 @@
             </choice>
         </element>
         <element label="Technical specifications" max_length="1000" name="technical_specifications" type="string"/>
-        <element label="Name" max_length="100" name="name" type="string"/>
+        <element display="true" label="Name" max_length="100" name="name" type="string"/>
         <element default="0" label="Total of evaluations" max_length="40" name="total_of_evaluations" type="integer"/>
         <element label="Brand" max_length="40" name="brand" type="string"/>
         <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Code" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="name"/>
+        </index>
     </element>
 </database>
